@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gullkhan</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: #020617;
+            padding: 15px 30px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            color: #38bdf8;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 100px 30px;
+            min-height: 100vh;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            color: #38bdf8;
+        }
+
+        .hero p {
+            margin-top: 15px;
+            max-width: 600px;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            background: #38bdf8;
+            color: black;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #020617;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: #0ea5e9;
+            color: black;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h1>Gullkhan</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Welcome to Gullkhan</h2>
+    <p>This is Gullkhan official website. Technology, coding, and innovation in one place.</p>
+    <button class="btn">Explore</button>
+</section>
+
+<section id="about">
+    <h2>About</h2>
+    <p>Hello! My name is Gullkhan. I love programming, technology, and creating projects.</p>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>Android Apps</h3>
+            <p>Custom Android application development.</p>
+        </div>
+
+        <div class="card">
+            <h3>Tech Projects</h3>
+            <p>ESP8266, IoT and hardware projects.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: gullkhan@example.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Gullkhan. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
